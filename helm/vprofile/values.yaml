@@ -1,7 +1,7 @@
 defaultUser: guest
 app:
   image: 790304249958.dkr.ecr.us-east-1.amazonaws.com/vprofileappimg
-  tag: 7aaa7ca
+  tag: 5525918
   replicas: 1
   containerPort: 8080
   servicePort: 8080
